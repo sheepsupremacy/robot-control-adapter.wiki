@@ -1,3 +1,3 @@
 Welcome to the RCA wiki!
 
-![](//placehold.it/150x100)
+![](//drive.google.com/open?id=1JywNpXR4xKKWwXXK-tVFHZJupI6fe4ik)
