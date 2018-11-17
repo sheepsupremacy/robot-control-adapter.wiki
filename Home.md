@@ -1,3 +1,3 @@
 Welcome to the RCA wiki!
 
-![](//draw.io/#G1JywNpXR4xKKWwXXK-tVFHZJupI6fe4ik)
+![](//https://wmpics.pics/di-S7G1.jpg)
